@@ -1,0 +1,5 @@
+      O que é um tipo de dados?
+O tipo de dados é a classificação de um dado ou variável, se o dado por exemplo: é int, string, float, bool, double,...
+
+      Para que servem os tipos?
+Para otimizar o codigo, documentar o mesmo, especializar o tamanho da variavel, definir de maneira mais concisa e recusar operações inválidas.
