@@ -6,7 +6,12 @@ void main (void) {
 }
 
 O que você espera que aconteça ao compilar o programa? Por quê?
+Dê erro, pois a soma está sendo feita entre um número e um texto.
 
 Quais são os tipos dos operandos na operação de subtração?
+int e string.
 
 Transcreva a mensagem de erro de compilação e a explique.
+error: invalid operands to binary - (have ‘int’ and ‘char *’)
+
+o erro é dade devido aos operantes serem invalidos em uma subtração tem um int e uma char, é como tentar fazer 1 - "dois".
